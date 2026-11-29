@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **PL:** To repozytorium jest zarchiwizowane. Od nowej wersji kursu (koniec 2026 roku) wszystkie szablony i pliki projektu znajdują się w repozytorium [claude-course](https://github.com/pnowy/claude-course).
+>
+> **EN:** This repository is archived. Since the new version of the course (end of 2026), all templates and project files live in the [claude-course](https://github.com/pnowy/claude-course) repository.
+
 # Claude Course Tanstack Starter
 
 ## Getting Started
